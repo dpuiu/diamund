@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use DIAMUND, please cite the following publication."
+type: software
+
+title: "DIAMUND"
+version: "1.0"
+
+authors:
+  - family-names: "Salzberg"
+    given-names: "Steven L."
+  - family-names: "Pertea"
+    given-names: "Mihaela"
+  - family-names: "Fahrner"
+    given-names: "Jill A."
+  - family-names: "Sobreira"
+    given-names: "Nara"
+
+repository-code: "https://github.com/salzberg-lab/diamund"
+
+abstract: >
+  DIAMUND (Direct Alignment for Mutation Discovery) identifies de novo
+  and somatic mutations by directly comparing sequencing data between
+  related samples, avoiding alignment to a reference genome and greatly
+  reducing the number of candidate variants.
+
+keywords:
+  - variant calling
+  - mutation discovery
+  - exome sequencing
+  - whole genome sequencing
+  - bioinformatics
+
+references:
+  - type: article
+    title: "DIAMUND: Direct Comparison of Genomes to Detect Mutations"
+    authors:
+      - family-names: "Salzberg"
+        given-names: "Steven L."
+      - family-names: "Pertea"
+        given-names: "Mihaela"
+      - family-names: "Fahrner"
+        given-names: "Jill A."
+      - family-names: "Sobreira"
+        given-names: "Nara"
+    journal: "Human Mutation"
+    year: 2014
+    volume: "35"
+    issue: "3"
+    pages: "283-288"
+    doi: "10.1002/humu.22503"
+    pmid: "24375697"
+    pmcid: "PMC4031744"
