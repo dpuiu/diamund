@@ -94,3 +94,11 @@ Bellow are links to the latest verions of the software listed above (just be awa
 - [*Amos(Minimo)*](https://sourceforge.net/apps/mediawiki/amos/index.php?title=AMOS)
 - [*Mummer*](https://mummer.sourceforge.net/)
 - [*UniVec*](ftp://ftp.ncbi.nih.gov/pub/UniVec/)
+
+# Additional Documentation
+
+See the repository's [Wiki](https://github.com/salzberg-lab/diamund/wiki) for additional documentation.
+
+## Publication
+
+PMC: [https://pmc.ncbi.nlm.nih.gov/articles/PMC3143108/](DIAMUND: direct comparison of genomes to detect mutations)
